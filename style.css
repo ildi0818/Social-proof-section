@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding-block: 50px;
+    font-size: 15px;
+    font-family: "League Spartan", sans-serif;
+}
+
+section,
+.block {
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    margin-inline: 20px;
+    color: hsl(300, 43%, 22%);
+}
+
+h1 + p {
+    margin: 20px 0 35px 0;
+    color: hsl(303, 10%, 53%);
+    line-height: 1.4rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.block {
+    background-color: hsl(300, 24%, 96%);
+    padding: 20px 35px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.block img {
+    margin: 0 5px 10px 0;
+    width: 18px;
+}
+
+h2 {
+    color: hsl(300, 43%, 22%);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.third {
+    margin-bottom: 35px;
+}
+
+.card {
+    margin: 0 auto;
+    margin-block-start: 20px;
+    padding: 30px;
+    max-width: 300px;
+    background-color: hsl(300, 43%, 22%);
+    border-radius: 8px;
+}
+
+.card > div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+img {
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 25px;
+}
+
+h3 {
+    color: hsl(0, 0%, 100%);
+}
+
+h3 + p {
+    color: hsl(333, 80%, 67%);
+}
+
+p {
+    color: hsl(300, 24%, 96%);
+    line-height: 1.3rem;
+}
+
